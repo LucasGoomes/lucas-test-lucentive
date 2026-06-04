@@ -10,5 +10,5 @@ Examples:
 
 ## Goal
 
-TODO
+Gmail UI Clone, just front end, no backend
 
